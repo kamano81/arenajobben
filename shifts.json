@@ -3788,5 +3788,41 @@
     "status": "pending",
     "tag": "",
     "source": "email"
+  },
+  {
+    "id": "d7sbxdvui3u8",
+    "event": "Vinterkonferensen 9/1",
+    "venue": "Strawberry Arena, Stockholm",
+    "date": "2027-01-09",
+    "start": "17:00",
+    "end": "02:30",
+    "rate": 0,
+    "status": "pending",
+    "tag": "",
+    "source": "email"
+  },
+  {
+    "id": "hf0n6sc6ukb5",
+    "event": "Vinterkonferensen 10/1",
+    "venue": "Strawberry Arena, Stockholm",
+    "date": "2027-01-10",
+    "start": "17:00",
+    "end": "04:30",
+    "rate": 0,
+    "status": "pending",
+    "tag": "",
+    "source": "email"
+  },
+  {
+    "id": "a63wpoz00atq",
+    "event": "Sverige - Skottland",
+    "venue": "3Arena, Stockholm",
+    "date": "2026-12-05",
+    "start": "13:30",
+    "end": "19:00",
+    "rate": 0,
+    "status": "pending",
+    "tag": "F&B",
+    "source": "email"
   }
 ]
