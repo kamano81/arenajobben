@@ -2966,8 +2966,8 @@
     "event": "SIHS 3 Dec",
     "venue": "Strawberry Arena, Stockholm",
     "date": "2026-12-03",
-    "start": "16:00",
-    "end": "23:30",
+    "start": "18:00",
+    "end": "23:15",
     "rate": 0,
     "status": "confirmed",
     "tag": "PREMIUM",
@@ -3821,7 +3821,7 @@
     "start": "13:30",
     "end": "19:00",
     "rate": 0,
-    "status": "pending",
+    "status": "reserve",
     "tag": "F&B",
     "source": "email"
   }
