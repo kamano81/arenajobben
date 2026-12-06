@@ -2866,42 +2866,6 @@
     "source": "email"
   },
   {
-    "id": "yq9gb4gxw7a7",
-    "event": "SIHS 3 Dec",
-    "venue": "Strawberry Arena, Stockholm",
-    "date": "2026-12-03",
-    "start": "14:00",
-    "end": "23:30",
-    "rate": 0,
-    "status": "pending",
-    "tag": "",
-    "source": "email"
-  },
-  {
-    "id": "7umnjw5d6ugs",
-    "event": "SIHS 4 Dec",
-    "venue": "Strawberry Arena, Stockholm",
-    "date": "2026-12-04",
-    "start": "17:00",
-    "end": "23:30",
-    "rate": 0,
-    "status": "pending",
-    "tag": "",
-    "source": "email"
-  },
-  {
-    "id": "x1pisovz03z9",
-    "event": "SIHS 5 Dec",
-    "venue": "Strawberry Arena, Stockholm",
-    "date": "2026-12-05",
-    "start": "16:00",
-    "end": "23:30",
-    "rate": 0,
-    "status": "pending",
-    "tag": "",
-    "source": "email"
-  },
-  {
     "id": "notjxqdzh8dr",
     "event": "SIHS 6 Dec",
     "venue": "Strawberry Arena, Stockholm",
@@ -3190,18 +3154,6 @@
     "source": "email"
   },
   {
-    "id": "4q6u6b5yodp9",
-    "event": "AIK Hockey - Nybro",
-    "venue": "Hovet, Stockholm",
-    "date": "2026-12-02",
-    "start": "17:00",
-    "end": "22:00",
-    "rate": 0,
-    "status": "pending",
-    "tag": "",
-    "source": "email"
-  },
-  {
     "id": "n70ez1toezli",
     "event": "Hyrox 10/12",
     "venue": "Strawberry Arena, Stockholm",
@@ -3466,18 +3418,6 @@
     "source": "email"
   },
   {
-    "id": "ogwvyk9k68pu",
-    "event": "Team Sportia 2/12",
-    "venue": "Scandinavian XPO, Arlandastad",
-    "date": "2026-12-02",
-    "start": "06:30",
-    "end": "03:00",
-    "rate": 0,
-    "status": "pending",
-    "tag": "",
-    "source": "email"
-  },
-  {
     "id": "260j7r2boej5",
     "event": "Aespa",
     "venue": "Avicii Arena, Stockholm",
@@ -3634,30 +3574,6 @@
     "source": "email"
   },
   {
-    "id": "hi1rvj3cpfzj",
-    "event": "Heliview Konferens",
-    "venue": "3Arena, Stockholm",
-    "date": "2026-12-01",
-    "start": "08:00",
-    "end": "17:15",
-    "rate": 0,
-    "status": "pending",
-    "tag": "",
-    "source": "email"
-  },
-  {
-    "id": "rxxdyfdrvdzl",
-    "event": "Fanzone",
-    "venue": "Annexet, Stockholm",
-    "date": "2026-12-05",
-    "start": "12:00",
-    "end": "16:45",
-    "rate": 0,
-    "status": "pending",
-    "tag": "",
-    "source": "email"
-  },
-  {
     "id": "wgcn2czkld93",
     "event": "Hyrox",
     "venue": "portal.tarantsec.se",
@@ -3666,18 +3582,6 @@
     "end": "",
     "rate": 0,
     "status": "reserve",
-    "tag": "",
-    "source": "email"
-  },
-  {
-    "id": "tcprrzlixyys",
-    "event": "Team Sportia 1/12",
-    "venue": "Scandinavian XPO, Arlandastad",
-    "date": "2026-12-01",
-    "start": "06:30",
-    "end": "20:30",
-    "rate": 0,
-    "status": "pending",
     "tag": "",
     "source": "email"
   },
