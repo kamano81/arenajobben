@@ -2866,18 +2866,6 @@
     "source": "email"
   },
   {
-    "id": "notjxqdzh8dr",
-    "event": "SIHS 6 Dec",
-    "venue": "Strawberry Arena, Stockholm",
-    "date": "2026-12-06",
-    "start": "16:00",
-    "end": "22:30",
-    "rate": 0,
-    "status": "pending",
-    "tag": "",
-    "source": "email"
-  },
-  {
     "id": "xo1sxa8rwiy9",
     "event": "Tarantsec Awards",
     "venue": "Stockholm stad, Stockholm",
@@ -3234,18 +3222,6 @@
     "end": "01:15",
     "rate": 0,
     "status": "reserve",
-    "tag": "",
-    "source": "email"
-  },
-  {
-    "id": "dljstkautjhm",
-    "event": "AIK Hockey - Almtuna",
-    "venue": "Hovet, Stockholm",
-    "date": "2026-12-06",
-    "start": "12:00",
-    "end": "17:00",
-    "rate": 0,
-    "status": "pending",
     "tag": "",
     "source": "email"
   },
