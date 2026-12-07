@@ -3158,10 +3158,10 @@
     "event": "Hyrox 11/12",
     "venue": "Strawberry Arena, Stockholm",
     "date": "2026-12-11",
-    "start": "",
-    "end": "",
+    "start": "17:00",
+    "end": "00:00",
     "rate": 0,
-    "status": "pending",
+    "status": "confirmed",
     "tag": "",
     "source": "email"
   },
@@ -3763,6 +3763,30 @@
     "rate": 0,
     "status": "pending",
     "tag": "PREMIUM",
+    "source": "email"
+  },
+  {
+    "id": "qgtvw2sl75g3",
+    "event": "Hyrox",
+    "venue": "portal.tarantsec.se",
+    "date": "2026-12-10",
+    "start": "",
+    "end": "",
+    "rate": 0,
+    "status": "reserve",
+    "tag": "",
+    "source": "email"
+  },
+  {
+    "id": "9pw589pk8qbe",
+    "event": "DIF Dam Hockey",
+    "venue": "Hovet, Stockholm",
+    "date": "2026-12-11",
+    "start": "15:30",
+    "end": "22:00",
+    "rate": 0,
+    "status": "pending",
+    "tag": "",
     "source": "email"
   }
 ]
