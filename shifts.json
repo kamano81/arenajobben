@@ -3329,7 +3329,7 @@
     "start": "16:30",
     "end": "23:00",
     "rate": 0,
-    "status": "pending",
+    "status": "reserve",
     "tag": "PREMIUM",
     "source": "email"
   },
