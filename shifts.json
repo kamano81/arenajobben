@@ -4040,5 +4040,29 @@
     "status": "pending",
     "tag": "PREMIUM",
     "source": "email"
+  },
+  {
+    "id": "vh769ta4j1ze",
+    "event": "AIK - IFK Värnamo",
+    "venue": "Strawberry Arena, Stockholm",
+    "date": "2027-02-27",
+    "start": "13:00",
+    "end": "17:00",
+    "rate": 0,
+    "status": "pending",
+    "tag": "",
+    "source": "email"
+  },
+  {
+    "id": "orksubsqblch",
+    "event": "AIK - IFK Värnamo",
+    "venue": "Strawberry Arena, Stockholm",
+    "date": "2027-02-27",
+    "start": "12:00",
+    "end": "18:00",
+    "rate": 0,
+    "status": "pending",
+    "tag": "PREMIUM",
+    "source": "email"
   }
 ]
