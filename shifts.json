@@ -4061,7 +4061,7 @@
     "start": "12:00",
     "end": "18:00",
     "rate": 0,
-    "status": "pending",
+    "status": "reserve",
     "tag": "PREMIUM",
     "source": "email"
   },
