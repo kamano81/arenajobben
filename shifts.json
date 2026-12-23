@@ -4094,10 +4094,10 @@
     "event": "Hammarby - IFK Norrköping FK",
     "venue": "3Arena, Stockholm",
     "date": "2027-03-07",
-    "start": "13:15",
-    "end": "17:15",
+    "start": "15:15",
+    "end": "19:15",
     "rate": 0,
-    "status": "pending",
+    "status": "confirmed",
     "tag": "",
     "source": "email"
   },
@@ -4111,6 +4111,18 @@
     "rate": 0,
     "status": "pending",
     "tag": "PREMIUM",
+    "source": "email"
+  },
+  {
+    "id": "6xf621o4gqb9",
+    "event": "AIK - IK Sirius",
+    "venue": "Strawberry Arena, Stockholm",
+    "date": "2027-01-22",
+    "start": "16:30",
+    "end": "22:30",
+    "rate": 0,
+    "status": "pending",
+    "tag": "",
     "source": "email"
   }
 ]
