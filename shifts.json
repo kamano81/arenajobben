@@ -3857,7 +3857,7 @@
     "start": "16:00",
     "end": "23:00",
     "rate": 0,
-    "status": "pending",
+    "status": "confirmed",
     "tag": "",
     "source": "email"
   },
