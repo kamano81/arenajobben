@@ -4121,7 +4121,7 @@
     "start": "16:30",
     "end": "22:30",
     "rate": 0,
-    "status": "pending",
+    "status": "reserve",
     "tag": "",
     "source": "email"
   },
