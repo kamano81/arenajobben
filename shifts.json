@@ -4124,5 +4124,29 @@
     "status": "pending",
     "tag": "",
     "source": "email"
+  },
+  {
+    "id": "uk3ao7px4fdg",
+    "event": "Sverige - Brasilien",
+    "venue": "Strawberry Arena, Stockholm",
+    "date": "2026-03-30",
+    "start": "17:30",
+    "end": "23:00",
+    "rate": 0,
+    "status": "pending",
+    "tag": "",
+    "source": "email"
+  },
+  {
+    "id": "8pkga6prpb6k",
+    "event": "Sverige - Brasilien",
+    "venue": "Strawberry Arena, Stockholm",
+    "date": "2027-03-30",
+    "start": "",
+    "end": "",
+    "rate": 0,
+    "status": "pending",
+    "tag": "PREMIUM",
+    "source": "email"
   }
 ]
